@@ -1,0 +1,39 @@
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+TestResults/
+*.nupkg
+
+# Angular / Node
+**/node_modules/
+**/dist/
+.angular/
+npm-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+
+# Local config / secrets
+appsettings.Local.json
+.env
+.env.*
+
+# SQL Server binary files (use database/*.sql instead)
+*.mdf
+*.ldf
+*.ndf
+*.bak
+
+# IDE / OS
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
